@@ -8,3 +8,6 @@
 
 
 ## Day 2 sessions
+
+![IMG_20220924_094722687](https://user-images.githubusercontent.com/7682389/192097585-491a49dd-c8fd-4363-ad46-8af38e8d335d.jpg)
+![IMG_20220924_094728715](https://user-images.githubusercontent.com/7682389/192097580-942d3662-21f8-4119-bc51-7f4d230b3dc8.jpg)
