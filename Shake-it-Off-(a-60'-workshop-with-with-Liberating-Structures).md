@@ -24,7 +24,7 @@ Liberating Structures used in the workshop:
 * The Liberators [75+ articles](https://medium.com/the-liberators/liberating-structures/home) on Liberating Structures
 
 **LS in development:**
-Here's the link to [the Trello board](https://trello.com/b/9l6MUKTQ/ls-in-development) with all the "LS in development" structures.
+* Here's the link to [the Trello board](https://trello.com/b/9l6MUKTQ/ls-in-development) with all the "LS in development" structures.
 
 **Articles about Liberating Structures & Scrum:**
 * [The Value of Liberating Structures for Scrum Masters](http://bit.ly/2VmAcUa)
