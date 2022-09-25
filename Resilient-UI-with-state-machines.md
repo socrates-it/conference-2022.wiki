@@ -1,3 +1,3 @@
-The repo with the code
+Repo with the code
 
 https://github.com/iacoware/fetch-a-cat
